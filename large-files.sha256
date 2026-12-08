@@ -1,0 +1,5 @@
+662285135da72dcd10fa6d30749284fb93046ea611c134de064f53685c24dadb 2 kernelbuilt/riscv32/nds32le-linux-glibc-v5d.txz
+f7050a79710314111efaac12cac3d36d5b77fb9598ecd8b0b115dca85d660c96 3 rootfsbuilt/riscv/nds32le-linux-musl-v5d.tar.xz
+0fb8e89eeaf2adcbaad97ab7fa567f0d53d0e7f200ceae345fdfda7f9b2526dd 2 toolchain/Xuantie-900-gcc-elf-newlib-x86_64-V2.10.1.tar.gz
+f53f133e895cf66041c6bce49a2268de2a413a3d7fe41434b8f84f16b953d44b 4 toolchain/Xuantie-900-gcc-linux-5.10.4-glibc-x86_64-V2.8.1.tar.xz
+89e9bfc7ffe615f40a72c2492df0488f25fc20404e5f474501c8d55941337f71 2 toolchain/gcc-linaro-7.2.1-2017.11-x86_64_arm-linux-gnueabi.tar.xz
